@@ -1,0 +1,6 @@
+@PrChecker.Api_HostAddress = http://localhost:5200
+
+GET {{PrChecker.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
